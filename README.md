@@ -1,14 +1,52 @@
-📊 Power BI Capstone: E-commerce Data Analytics  
-📍 Advanced Data Visualization & Business Insights
+E-commerce Business Intelligence Dashboard
 
-🚀 Project Overview  
-This capstone focuses on leveraging Power BI to analyze e-commerce performance through interactive dashboards. It explores sales trends, customer behavior, and operational efficiency using business intelligence techniques.
+Overview
+This project analyzes e-commerce data to extract insights and present them through interactive dashboards. The goal is to simulate real-world business intelligence work by connecting raw data to actionable business decisions.
 
-📂 Datasets Used  
-This project utilizes 9 datasets for data-driven insights: ✅ Customers Dataset – Customer profiles & purchasing behavior ✅ Geolocation Dataset – Geographic distribution of customers & sellers ✅ Order Items Dataset – Sales transactions & product details ✅ Order Payments Dataset – Payment methods & transaction insights ✅ Order Reviews Dataset – Customer ratings & feedback ✅ Orders Dataset – Order processing & delivery timelines ✅ Products Dataset – Product catalog & metadata ✅ Sellers Dataset – Merchant details & listings ✅ Product Categories – Classification of product offerings
+The analysis covers orders, customers, sellers, payments, and reviews, and builds dashboards to answer critical business questions such as:
+Which categories and sellers drive the most revenue?
+What are the patterns in customer behavior and retention?
+How do return rates and reviews affect overall business performance?
+What regional trends can be identified from customer orders?
 
-🎯 Key Analytical Insights  
-🔹 Top 10 Categories by Total Sales – Revenue-based ranking 📊 🔹 Delayed Orders Analysis – Identifying late deliveries 🚚 🔹 Monthly Trend: Delayed vs. On-Time Orders – Drillthrough analysis 📅 🔹 Payment Method Insights – Most preferred payment modes 🔄 🔹 Product Rating Analysis – Best & worst-rated products ⭐ 🔹 State-wise Sales Breakdown – Regional sales performance 🗺️ 🔹 Seasonal Sales Patterns – Quarterly revenue trends 🔄 🔹 Revenue Performance – Yearly earnings visualization 💰
 
-🎨 Power BI Dashboard Features  
-✅ Interactive Visuals – Engaging graphs for dynamic exploration ✅ Filters & Slicers – Customizable views for better insights ✅ Drillthrough Feature – In-depth analysis on order performance
+Objectives:
+Clean and transform raw e-commerce datasets into analysis-ready form.
+Use SQL and Excel for exploratory analysis and data preparation.
+Build interactive dashboards in Power BI to support business decisions.
+Derive insights relevant to e-commerce growth, retention, and operational efficiency.
+
+
+Tools and Technologies:
+SQL: Data cleaning and querying.
+Excel: Preprocessing and quick exploration.
+Power BI: Dashboard creation and visualization.
+
+
+Dashboards:
+1. Sales and Revenue Dashboard
+   Gross Merchandise Value (GMV) trends.
+   Top-performing categories and sellers.
+
+2. Customer Insights Dashboard
+   Retention and repeat purchase analysis.
+   Region-wise customer distribution.
+
+3. Operational Insights Dashboard
+   Return rates by category and seller.
+   Delivery performance and payment modes.
+
+
+Results:
+The dashboards created as part of this project provide a single source of truth for analyzing business performance. They demonstrate how data-driven decision-making can:
+  Identify high-value customers and sellers.
+  Reduce losses due to high return rates.
+  Improve retention by monitoring cohorts.
+  Support operational efficiency through data visibility.
+
+
+Author
+Developed by Sakshi Ladda as part of a business intelligence project to demonstrate data analysis, dashboarding, and storytelling with e-commerce data.
+
+
+
